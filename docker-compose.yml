@@ -1,0 +1,27 @@
+services:
+  agents:
+    build: ./agents
+    volumes:
+      - ./data:/app/data
+
+  backend:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./data:/app/data
+      - backend_db:/app
+    depends_on:
+      - agents
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - API_URL=http://backend:4000
+    depends_on:
+      - backend
+
+volumes:
+  backend_db:

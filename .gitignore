@@ -1,0 +1,8 @@
+node_modules/
+.next/
+*.db
+backend/node_modules/
+agents/__pycache__/
+*.pyc
+.env
+.env.local

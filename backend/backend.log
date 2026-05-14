@@ -1,0 +1,12 @@
+Virtual Gallery API running on http://localhost:4000
+TypeError: rows is not iterable
+    at C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\server.js:59:23
+    at Layer.handle [as handle_request] (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\index.js:280:10)
+    at jsonParser (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\body-parser\lib\types\json.js:113:7)
+    at Layer.handle [as handle_request] (C:\Users\rperi\OneDrive\Desktop\TCG\galleria\Future\2026\repo\digital gallery\backend\node_modules\express\lib\router\layer.js:95:5)
